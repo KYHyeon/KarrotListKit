@@ -16,6 +16,13 @@ struct RootView: View {
           .navigationTitle("VerticalLayout")
           .navigationBarTitleDisplayMode(.inline)
         }
+        NavigationLink("DidEndDisplayingEvent") {
+          UIViewRepresentation { _ in
+            DidEndDisplayingEventSampleView()
+          }
+          .navigationTitle("DidEndDisplayingEvent")
+          .navigationBarTitleDisplayMode(.inline)
+        }
       }
       .navigationTitle("KarrotListKit")
       .navigationBarTitleDisplayMode(.inline)
